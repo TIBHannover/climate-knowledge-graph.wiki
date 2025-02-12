@@ -28,6 +28,13 @@ Licence: GNU General Public License (GPL) https://www.gnu.org/licenses/gpl-3.0.h
 * Create the data store using Wikibase
 * Create service for disseminating and using reports: Their knowledge, and to republish parts of reports in collated publications
 
+```mermaid
+flowchart LR
+    A(Corpus) --> B
+    B(Data Store) --> C
+    C(Knowledge Service) 
+```
+
 ## Example knowledge graphs made with Wikibase
 
 * [Scholia ](https://scholia.toolforge.org/) 
