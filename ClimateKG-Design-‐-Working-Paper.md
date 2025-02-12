@@ -29,10 +29,10 @@ Licence: GNU General Public License (GPL) https://www.gnu.org/licenses/gpl-3.0.h
 
 ## Example knowledge graphs made with Wikibase
 
-* Scholia
-* Factgrid
-* Enslaved
-* Open Street Map
+* [Scholia ](https://scholia.toolforge.org/) 
+* [Factgrid](database.factgrid.de)
+* [Enslaved](https://enslaved.org/)
+* [Open Street Map metadata](https://wiki.openstreetmap.org/wiki/Data_items)
 
 
 
