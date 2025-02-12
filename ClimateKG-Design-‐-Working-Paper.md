@@ -15,10 +15,26 @@ Licence: GNU General Public License (GPL) https://www.gnu.org/licenses/gpl-3.0.h
 ## Design principles
 
 * Keep it simple: Follow Gene and Protein databank models
-* Follow UK Govenment Digital Service (GDS) design guidlines
+* Follow UK Govenment Digital Service (GDS) [design principles](Government Design Principles)
 * Use OpenNotebook Science methods
-* Use UN Open Science recommendations
+* Use UN Open Science Recommendations
 * Documentation and testing
+* Use RDF design 
+
+## Knowledge Graph context
+
+* Create a structured data store for a static report corpus
+* Create the data store using Wikibase
+* Create service for disseminating and using reports: Their knowledge, and to republish parts of reports in collated publications
+
+## Example knowledge graphs made with Wikibase
+
+* Scholia
+* Factgrid
+* Enslaved
+* Open Street Map
+
+
 
 
  
