@@ -2,7 +2,7 @@ Climate knowledge graph (ClimateKG) wiki!
 
 ## Knowledge graph design (for ClimateKG)
 
-[Climate Knowledge Graph Design - Working Paper](ClimateKG-Design)
+[Climate Knowledge Graph Design - Working Paper](ClimateKG-Design-‐-Working-Paper)
 
 ## Discussion (on \#sematicClimate GitHub)
 
