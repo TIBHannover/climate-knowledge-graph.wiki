@@ -35,6 +35,8 @@ flowchart LR
     C(Knowledge Service) 
 ```
 
+[Edit diagram](https://mermaid.live/edit#pako:eNo9jcsKgzAQRX8lzMqC_kAWhaq7dlV3JZshGR-QZCQmlSL-eyPS3tXccwbuBpoNgYTe8qpHDFE8nsqLnFvRcJjTchFVdRX1CeuixYiiixzoFM0pmuLuebVkBhIdhfeks1f-kFCCo-BwMnlnO4iCOJIjBTKfhnpMNipQfs-vmCJ3H69BxpCohMBpGEH2aJfc0mwwUjvhEND96Yz-xfzr-xdJc0RV)
+
 ## Example knowledge graphs made with Wikibase
 
 * [Scholia ](https://scholia.toolforge.org/) 
