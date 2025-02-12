@@ -18,8 +18,9 @@ Licence: GNU General Public License (GPL) https://www.gnu.org/licenses/gpl-3.0.h
 * Follow UK Govenment Digital Service (GDS) [design principles](Government Design Principles)
 * Use OpenNotebook Science methods
 * Use UN Open Science Recommendations
-* Documentation and testing
+* Documentation, Graphvis diagrams, and testing
 * Use RDF design 
+* Automation
 
 ## Knowledge Graph context
 
