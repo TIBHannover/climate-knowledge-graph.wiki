@@ -15,7 +15,7 @@ Licence: GNU General Public License (GPL) https://www.gnu.org/licenses/gpl-3.0.h
 ## Design principles
 
 * Keep it simple: Follow Gene and Protein databank models
-* Follow UK Govenment Digital Service (GDS) [design principles](Government Design Principles)
+* Follow UK Govenment Digital Service (GDS) [design principles](https://www.gov.uk/guidance/government-design-principles)
 * Use OpenNotebook Science methods
 * Use UN Open Science Recommendations
 * Documentation, Graphvis diagrams, and testing
