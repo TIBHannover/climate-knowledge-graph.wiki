@@ -48,7 +48,7 @@ flowchart LR
 
 [Zotero collection](https://www.zotero.org/groups/2437020/semanticclimate/collections/IXBQXNLH)
 
-Renat Shigapov. “Wikibase Knowledge Graphs”. Zenodo, December 10, 2022. https://doi.org/10.5281/zenodo.7421247.
+Renat Shigapov. “Wikibase Knowledge Graphs”. Zenodo, December 10, 2022. https://github.com/shigapov/wikibase-knowledge-graphs https://doi.org/10.5281/zenodo.7421247.
  
 An Analysis of Links in Wikidata https://2022.eswc-conferences.org/wp-content/uploads/2022/05/paper_41_Haller_et_al.pdf#page=11.15 
 
