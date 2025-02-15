@@ -44,7 +44,12 @@ flowchart LR
 * [Enslaved](https://enslaved.org/)
 * [Open Street Map metadata](https://wiki.openstreetmap.org/wiki/Data_items)
 
+## Literature
 
+[Zotero collection](https://www.zotero.org/groups/2437020/semanticclimate/collections/IXBQXNLH)
 
+Renat Shigapov. “Wikibase Knowledge Graphs”. Zenodo, December 10, 2022. https://doi.org/10.5281/zenodo.7421247.
+ 
+An Analysis of Links in Wikidata https://2022.eswc-conferences.org/wp-content/uploads/2022/05/paper_41_Haller_et_al.pdf#page=11.15 
 
  
