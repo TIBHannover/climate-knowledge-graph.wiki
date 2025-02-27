@@ -44,6 +44,30 @@ flowchart LR
 * [Enslaved](https://enslaved.org/)
 * [Open Street Map metadata](https://wiki.openstreetmap.org/wiki/Data_items)
 
+## How to import HTML reports into Wikibase?
+
+* About Wikibase - https://en.wikipedia.org/wiki/Wikibase
+
+Wikibase data model:
+
+* Relations - https://www.wikidata.org/wiki/Help:Basic_membership_properties
+* Properties in Wikidata appear to be arbitarily assigned IDs and are not 100% stable - Mapping to these Wikidata properties will follow later in development.
+
+### Work prgramme 
+
+#### In progress
+
+1. Wikibase technical tests: 
+a. Install and create resusable dev environment 
+b. Establish TIB hosting
+c. Establish data import workflow: Wikibaseintegrator Python API; Selenium screen scraping
+d. Improve publishing workflow #1: Quarto and WB2NB
+2. Describe current situation: a. Graphvis diagrams of current workflow and how imagine it extends to future workflows, and b. write a plain language description of simple relationship model.
+
+#### Roadmap
+
+
+
 ## Literature
 
 [Zotero collection](https://www.zotero.org/groups/2437020/semanticclimate/collections/IXBQXNLH)
