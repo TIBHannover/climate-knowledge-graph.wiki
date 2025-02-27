@@ -46,7 +46,7 @@ flowchart LR
 
 ## How to import HTML reports into Wikibase?
 
-* About Wikibase - https://en.wikipedia.org/wiki/Wikibase
+* About Wikibase - https://en.wikipedia.org/wiki/Wikibase and https://www.mediawiki.org/wiki/Wikibase
 
 Wikibase data model:
 
@@ -66,6 +66,12 @@ d. Improve publishing workflow #1: Quarto and WB2NB
 
 #### Roadmap
 
+1. Import sample IPCC Chapter or report
+2. Import Dictionary
+3. Add Chapter Champions
+4. Add ORKG reborn articles - e.g., [ORKG reborn](https://reborn.orkg.org/statement/3fc1639ef601e03dbae18ea5bc4506a1) 
+5. Add Intern, courses, and Citizen Science OER programmes and skilling packages
+6. Test publishing pipelines: #1: Quarto, #2: CSS Paged Media, #3: Semantic Editor (related to ORKG reborn)
 
 
 ## Literature
