@@ -1,4 +1,8 @@
-Climate knowledge graph (ClimateKG) wiki!
+## Climate Knowledge Graph (ClimateKG) Wiki!
+
+## Project Management
+
+* [Project phases](phases)
 
 ## Methodology Climate Knowledge Graph (ClimateKG)
 
