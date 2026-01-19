@@ -16,4 +16,10 @@
 
 ## How fixes are distributed by file type / phases
 
-
+| HTML                            | wikitext                                 | MediaWiki import       |
+|---------------------------------|------------------------------------------|------------------------|
+| 1. Top & tail                   | 6. Outline numbering                     | 10. Headers ToC/No ToC |
+| 2. Boxes                        | 7. ref/foot text inline - MediaWiki Cite | 11. MediaWiki Template |
+| 3. Figure/Figure caption images | 8. Header levels                         |                        |
+| 4. Figure/Figure caption tables | 9. Chopping                              |                        |
+| 5. Ref/Footnote anomaly         |                                          |                        |
