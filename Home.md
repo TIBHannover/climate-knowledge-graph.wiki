@@ -1,6 +1,6 @@
 Climate knowledge graph (ClimateKG) wiki!
 
-## Methodology Climate Knowledge Graph (for ClimateKG)
+## Methodology Climate Knowledge Graph (ClimateKG)
 
 [Methodology Climate Knowledge Graph - Working Paper](ClimateKG-Methodology-‐-Working-Paper)
 
