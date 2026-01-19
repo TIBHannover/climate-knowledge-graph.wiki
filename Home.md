@@ -1,8 +1,8 @@
 Climate knowledge graph (ClimateKG) wiki!
 
-## Knowledge graph design (for ClimateKG)
+## Methodology Climate Knowledge Graph (for ClimateKG)
 
-[Climate Knowledge Graph Design - Working Paper](ClimateKG-Design-‐-Working-Paper)
+[Methodology Climate Knowledge Graph - Working Paper](ClimateKG-Methodology-‐-Working-Paper)
 
 ## Discussion (on \#sematicClimate GitHub)
 
