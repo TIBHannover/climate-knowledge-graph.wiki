@@ -1,12 +1,12 @@
 ## Notes
 
-Project name: Climate Knowledge Graph
+Project name: Climate Knowledge Graph (ClimateKG)
 
-Project status: Service development project
+Project status: Service R&D project
 
-Start date: 2025-02-11
+Start date: 2025-07-01
 
-Authors: Simon Worthington, email simon.worthington@tib.eu
+Authors: Simon Worthington, email simon.worthington@tib.eu: Laura Oldenbourg, email laura.oldenbourg@tib.eu
 
 Copyright: 2025, The Authors
 
@@ -18,7 +18,7 @@ Licence: GNU General Public License (GPL) https://www.gnu.org/licenses/gpl-3.0.h
 * Follow UK Govenment Digital Service (GDS) [design principles](https://www.gov.uk/guidance/government-design-principles)
 * Use OpenNotebook Science methods
 * Use UN Open Science Recommendations
-* Documentation, Graphvis diagrams, and testing
+* Documentation, Graphvis/Mermaid diagrams, and testing
 * Use RDF design 
 * Automation
 
@@ -26,7 +26,7 @@ Licence: GNU General Public License (GPL) https://www.gnu.org/licenses/gpl-3.0.h
 
 * Create a structured data store for a static report corpus
 * Create the data store using Wikibase
-* Create service for disseminating and using reports: Their knowledge, and to republish parts of reports in collated publications
+* Create service for using reports: Their knowledge, and to republish parts of reports in collated publications
 
 ```mermaid
 flowchart LR
