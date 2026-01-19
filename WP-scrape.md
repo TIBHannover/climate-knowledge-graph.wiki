@@ -1,3 +1,5 @@
+## Order of fixes
+
 1. Bring back content missing from clean.index.wiki.
   A. References/Footnotes
   B. Image/Image Caption content
@@ -8,6 +10,10 @@
   B. Boxs 
   C. Figure/Figure Caption 
   D. Manually review completeness and order by 2x people.
-5. Re-order headers
+5. Re-order header values
 6. Format Footnotes and References according to MediaWiki Cite rules. This has been explored using VS Code Copilot and there are solutions.
-7. MediaWiki/Wikibase import issues (This is a new phase as it is where the requirement of the system: MW/WB impact on the files)
+7. **NEXT PHASES:** MediaWiki/Wikibase import issues (This is a new phase as it is where the requirement of the system: MW/WB impact on the files)
+
+## How fixes are distributed by file type / phases
+
+
