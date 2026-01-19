@@ -7,3 +7,4 @@
 
 ## MediaWiki / Wikibase Import
 
+* [Import impact on import files](Import-impact)
