@@ -1,8 +1,9 @@
-## Manua, help, FAQ
+## Manua, help, FAQ, and Wikitext
 
 * https://www.mediawiki.org/wiki/Manual:Contents
 * https://www.mediawiki.org/wiki/Help:Contents
 * https://www.mediawiki.org/wiki/Manual:FAQ
+* https://en.wikipedia.org/wiki/Help:Wikitext
 
 ## MediaWiki
 
