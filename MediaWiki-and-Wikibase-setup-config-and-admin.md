@@ -1,0 +1,18 @@
+## MediaWiki
+
+### Checklist
+
+| Item  |  Status |  Tested by and date |
+|---|---|---|
+| File upload  | Works  |  Simon 2026-02-10 |
+| Licence enables  |   |   |
+
+### Setup
+
+#### Files
+
+1. Enable upload: https://www.mediawiki.org/wiki/Manual:Configuring_file_uploads php.ini `file_uploads = On ` and LocalSettings.php `$wgEnableUploads = true; # Enable uploads`
+2. Enable licence:
+
+
+## Wikibase
