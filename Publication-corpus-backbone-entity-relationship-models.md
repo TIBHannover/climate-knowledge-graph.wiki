@@ -1,4 +1,4 @@
-# A minimal fixed data model 
+# A minimal fixed data model for stucture only
 
 ## Consulted models
 
