@@ -1,3 +1,8 @@
+## Manual and help
+
+* https://www.mediawiki.org/wiki/Manual:Contents
+* https://www.mediawiki.org/wiki/Help:Contents
+
 ## MediaWiki
 
 ### Checklist
