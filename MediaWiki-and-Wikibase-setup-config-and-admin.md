@@ -3,7 +3,6 @@
 * https://www.mediawiki.org/wiki/Manual:Contents
 * https://www.mediawiki.org/wiki/Help:Contents
 * https://www.mediawiki.org/wiki/Manual:FAQ
-* https://en.wikipedia.org/wiki/Help:Wikitext
 
 ## MediaWiki
 
@@ -16,10 +15,25 @@
 
 ### Setup
 
-#### Files
+#### Files and images
+
+##### Files
 
 1. Enable upload: https://www.mediawiki.org/wiki/Manual:Configuring_file_uploads php.ini `file_uploads = On ` and LocalSettings.php `$wgEnableUploads = true; # Enable uploads`
 2. Enable licence:
 
+##### Images
+
+https://www.mediawiki.org/wiki/Help:Images
+
+
+
+#### Formatting 
+
+https://www.mediawiki.org/wiki/Help:Formatting
+
+#### Managing Pages, etc.
+
+* Cache - 
 
 ## Wikibase
