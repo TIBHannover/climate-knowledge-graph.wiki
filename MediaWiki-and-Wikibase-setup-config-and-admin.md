@@ -8,10 +8,10 @@
 
 ### Checklist
 
-| Item  |  Status |  Tested by and date |
-|---|---|---|
-| File upload  | Works  |  Simon 2026-02-10 |
-| Licence enables  |   |   |
+| Item  |  Status |  Tested by and date | Test link |
+|---|---|---|--- |
+| File upload  | Works  |  Simon 2026-02-10 | [File:Turin.jpg](https://test.kewl.org/wiki/File:Turin.jpg) |
+| Licence enables  |   |   | |
 
 ### Setup
 
