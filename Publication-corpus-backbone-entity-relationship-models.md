@@ -2,7 +2,7 @@
 
 ## Consulted models
 
-* See: [WikiProject_Books](https://www.wikidata.org/wiki/Wikidata:WikiProject_Books). About: Here [Functional Requirements for Bibliographic Records](https://en.wikipedia.org/wiki/Functional_Requirements_for_Bibliographic_Records) (FRBR) is references, but condenses: work, expression, manifestation, and item into -  "work" and "edition".
+* Title: **[WikiProject_Books](https://www.wikidata.org/wiki/Wikidata:WikiProject_Books)** About: Here [Functional Requirements for Bibliographic Records](https://en.wikipedia.org/wiki/Functional_Requirements_for_Bibliographic_Records) (FRBR) is references, but condenses: work, expression, manifestation, and item into -  "work" and "edition".
 
 ## Working example:
 
