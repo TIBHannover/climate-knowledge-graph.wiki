@@ -34,6 +34,6 @@ https://www.mediawiki.org/wiki/Help:Formatting
 
 #### Managing Pages, etc.
 
-* Cache - 
+* Cache - https://www.mediawiki.org/wiki/Manual:Purge `http://example.org/wiki/Main_Page?action=purge`
 
 ## Wikibase
