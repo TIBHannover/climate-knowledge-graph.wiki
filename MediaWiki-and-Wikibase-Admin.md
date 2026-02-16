@@ -36,4 +36,6 @@ https://www.mediawiki.org/wiki/Help:Formatting
 
 * Cache - https://www.mediawiki.org/wiki/Manual:Purge `http://example.org/wiki/Main_Page?action=purge`
 
+Add this to URL to purge cache: `?action=purge`
+
 ## Wikibase
