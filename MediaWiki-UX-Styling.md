@@ -11,6 +11,7 @@
 MediaWiki
 
 * https://monoskop.org/Monoskop
+* https://monoskop.org/Wikis
 
 Wikibase
 
