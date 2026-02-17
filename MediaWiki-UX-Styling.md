@@ -34,6 +34,7 @@ Site has these parts:
 * Presentation embeds from Wikibase/Sparql - which show off Wikibase queries
 * A GitLab presence (for public use we would use GtiLab and not Github)
 * Project Quarto website
+* Possibly a Federated Wikibase where we allow moderated and reviewed data uploads
 
 ## Task areas
 
