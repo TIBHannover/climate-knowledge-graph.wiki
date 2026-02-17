@@ -5,6 +5,17 @@
 ## Design Resources
 
 [How is styling done](https://www.mediawiki.org/wiki/Manual:Themes) in MediaWiki? 
+
+### Example site
+
+MediaWiki
+
+* https://monoskop.org/Monoskop
+
+Wikibase
+
+* https://wikiba.se/showcase/ 
+* https://www.wikidata.org/wiki/Wikidata:Tools/Visualize_data
  
 ## UX
 
