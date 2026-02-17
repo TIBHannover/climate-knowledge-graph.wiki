@@ -61,9 +61,9 @@ Site has these parts:
 * Footer default site policy links: imprint, Data Privacy, etc.
 * Coypright information and licences
 * Landing Pages
- * Home
- * About
- * Persona pages
- * TOC of all of Ar6
- * Data dashboard from Wikibase
+  * Home
+  * About
+  * Persona pages: DS, CS, Pol
+  * TOC of all of Ar6
+  * Data dashboard from Wikibase
 * Things needed on site: Aboutus, Roadmap, etc
