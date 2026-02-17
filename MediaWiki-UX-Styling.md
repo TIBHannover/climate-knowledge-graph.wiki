@@ -22,6 +22,17 @@ Have the site keep to standard MediaWiki layout as we wan to emulate the Wikiver
 
 MediaWiki Theme: Skin:Vector/2022 https://www.mediawiki.org/wiki/Skin:Vector/2022
 
+## Constraints / Notes
+
+The web presence of the project is determined by the MediaWiki/Wikibase and some of our other considerations.
+
+Site has these parts:
+
+* Wiki
+* Wikibase
+* SPARQL query interface
+* Presentation embeds from Wikibase/Sparql
+
 ## Task areas
 
 
