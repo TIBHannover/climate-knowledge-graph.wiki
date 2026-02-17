@@ -16,6 +16,10 @@ Wikibase
 
 * https://wikiba.se/showcase/ 
 * https://www.wikidata.org/wiki/Wikidata:Tools/Visualize_data
+
+Currated Wikibase list
+
+* https://openartbrowser.org/en/
  
 ## UX
 
@@ -49,4 +53,17 @@ Site has these parts:
 
 ## Task areas
 
-
+* Organise header
+* Enable languages
+* Footer
+* Footer: MediaWiki tools logos
+* Footer: Partner logos
+* Footer default site policy links: imprint, Data Privacy, etc.
+* Coypright information and licences
+* Landing Pages
+ * Home
+ * About
+ * Persona pages
+ * TOC of all of Ar6
+ * Data dashboard from Wikibase
+* Things needed on site: Aboutus, Roadmap, etc
