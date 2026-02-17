@@ -53,6 +53,7 @@ Site has these parts:
 
 ## Task areas
 
+* Branding assets: Font pair, color pallet, logo, name and strapline
 * Organise header
 * Enable languages
 * Footer
