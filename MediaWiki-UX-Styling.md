@@ -31,7 +31,9 @@ Site has these parts:
 * Wiki
 * Wikibase
 * SPARQL query interface
-* Presentation embeds from Wikibase/Sparql
+* Presentation embeds from Wikibase/Sparql - which show off Wikibase queries
+* A GitLab presence (for public use we would use GtiLab and not Github)
+* Project Quarto website
 
 ## Task areas
 
