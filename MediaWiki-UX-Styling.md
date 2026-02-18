@@ -17,6 +17,7 @@ Wikibase
 
 * https://wikiba.se/showcase/ 
 * https://www.wikidata.org/wiki/Wikidata:Tools/Visualize_data
+  * https://openartbrowser.org/en/
 
 Currated Wikibase list
 
