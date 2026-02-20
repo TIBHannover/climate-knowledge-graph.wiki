@@ -1,10 +1,27 @@
 ## IPCC Scrape
+### Scape (DONE)
+### HTML Fixes (WIP)
+### Pandoc fixes (TO DO)
+## MediaWiki Import
+### Automatic Page import (WIP)
+1. Setup / functioning (DONE)
+2. Set name of MediaWiki Page on import (WIP)
 
-* Make scrape using ArchiveBox WGET 
-* [Worpress Scrape](WP-scrape)
-  * PDF additions for missing files (AcrobatPro PDF > HTML) 
-* Gatsby Scrape
+> Needs modifying to include 'Ar6'
 
-## MediaWiki / Wikibase Import
+3. NB: Some Pages don't existing in the import as import only involves importing chapters. Example pages are: AR6 for a top level; Then a landing pages for each of the 7 reports.
+#### MediaWiki configurations for automatic import
+1. Set a Page Template
+2. Set Categories
+3. Enabling sitelink 
+'Direct Access' so Pages know their Wikibase entry (needed for generating ToC as well as allowing later infobox entries on Pages based on Wikibase entry)
 
-* [Import impact on import files](Import-impact)
+### Media upload
+1. Media upload setup (DONE)
+2. Image configuration for display (use default) (DONE)
+3. Auomatic media upload
+## Wikibase Import
+### Data model(s) setup
+1. Report backbone data model implementaion (WIP)
+### Automatic Wikibase entries for Pages of MediaWiki import (TO DO)
+
