@@ -26,9 +26,9 @@ Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 
 | Source CMS type | Report (Chapter) | MediaWiki | Link pattern wikitext source | Notes | Review status |
 |---|---|---|---|---|---|
-| Gatsbys | SYR/SPM | https://test.kewl.org/wiki/IPCC:Syr | '[[File:downloads/figures/summary-for-policymakers/IPCC_AR6_SYR_SPM_Figure1.png]]' |  | Correct SW 20 Feb |
-| Gatsbys | SYR/Longer report | https://test.kewl.org/wiki/IPCC:Syr:Longer-report | '[[File:../downloads/figures/IPCC_AR6_SYR_Table_2_2.png]]' |  |  |
-|  |  | File:Https://ipcc.ch/report/ar6/wg3/downloads/figures/IPCC AR6 SYR Table Figure 2 5.png | 'File:https://ipcc.ch/report/ar6/wg3/downloads/figures/IPCC AR6 SYR Table Figure 2 5.png' | With no square brackets. Only 1 instance. |  |
+| Gatsbys | SYR/SPM | https://test.kewl.org/wiki/IPCC:Syr | `[[File:downloads/figures/summary-for-policymakers/IPCC_AR6_SYR_SPM_Figure1.png]]` |  | Correct SW 20 Feb |
+| Gatsbys | SYR/Longer report | https://test.kewl.org/wiki/IPCC:Syr:Longer-report | `[[File:../downloads/figures/IPCC_AR6_SYR_Table_2_2.png]]` |  |  |
+|  |  | File:Https://ipcc.ch/report/ar6/wg3/downloads/figures/IPCC AR6 SYR Table Figure 2 5.png | `File:https://ipcc.ch/report/ar6/wg3/downloads/figures/IPCC AR6 SYR Table Figure 2 5.png` | With no square brackets. Only 1 instance. |  |
 
 ### Assets to be removed
 
