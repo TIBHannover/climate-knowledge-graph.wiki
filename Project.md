@@ -19,7 +19,7 @@
 ### Media upload
 1. Media upload setup (DONE)
 2. Image configuration for display (use default) (DONE)
-3. Auomatic media upload
+3. Auomatic media upload and display in Pages
 ## Wikibase Import
 ### Data model(s) setup
 1. Report backbone data model implementation (WIP)
