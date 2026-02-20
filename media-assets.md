@@ -14,8 +14,17 @@ Online?
 
 ## Filepath patterns
 
-Asset path patterns depenging on report type.
+Asset path patterns depending on report type.
 
 https://github.com/TIBHannover/climate-knowledge-graph/issues/129
 
+Note: When wikitext using ``File:`` it renders in MediaWiki as Capitalised link ``[[File:downloads`` turns to ``[[File:Downloads``
+
+Table of link patterns
+
+Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
+
+| Source CMS type | Report | MediaWiki | Link pattern wikitext source | Notes | Review status |
+|---|---|---|---|---|---|
+| Gatsbys | SYR | https://test.kewl.org/wiki/IPCC:Syr | [[File:downloads/figures/summary-for-policymakers/IPCC_AR6_SYR_SPM_Figure1.png]] |  | SW checked - correct 20Feb |
 
