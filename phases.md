@@ -22,6 +22,6 @@
 3. Auomatic media upload
 ## Wikibase Import
 ### Data model(s) setup
-1. Report backbone data model implementaion (WIP)
+1. Report backbone data model implementation (WIP)
 ### Automatic Wikibase entries for Pages of MediaWiki import (TO DO)
 
