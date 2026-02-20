@@ -4,6 +4,8 @@
 
 * [Project phases and steps](phases)
 
+#### Working notes
+
 * [Media assets](media-assets)
 
 ### How to documentation
