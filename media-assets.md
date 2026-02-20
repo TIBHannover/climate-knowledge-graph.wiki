@@ -6,7 +6,10 @@ SYR:SPM - No
 
 Online?
 
-**Note:** Doesn't give completeness as assets can be used for tables.
+**Note:** 
+
+1. Doesn't give completeness as assets can be used for tables.
+2. Web is different from print (in only minor, format specific context)
 
 ## Filepath patterns
 
