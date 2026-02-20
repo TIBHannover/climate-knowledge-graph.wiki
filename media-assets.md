@@ -26,5 +26,5 @@ Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 
 | Source CMS type | Report | MediaWiki | Link pattern wikitext source | Notes | Review status |
 |---|---|---|---|---|---|
-| Gatsbys | SYR | https://test.kewl.org/wiki/IPCC:Syr | [[File:downloads/figures/summary-for-policymakers/IPCC_AR6_SYR_SPM_Figure1.png]] |  | SW checked - correct 20Feb |
+| Gatsbys | SYR/SPM | https://test.kewl.org/wiki/IPCC:Syr | [[File:downloads/figures/summary-for-policymakers/IPCC_AR6_SYR_SPM_Figure1.png]] |  | SW checked - correct 20Feb |
 
