@@ -11,10 +11,9 @@
 
 3. NB: Some Pages don't existing in the import as import only involves importing chapters. Example pages are: AR6 for a top level; Then a landing pages for each of the 7 reports.
 #### MediaWiki configurations for automatic import
-1. Set a Page Template
-2. Set Categories
-3. Enabling sitelink 
-'Direct Access' so Pages know their Wikibase entry (needed for generating ToC as well as allowing later infobox entries on Pages based on Wikibase entry)
+1. Set a MediaWiki Page Template
+2. Set MediaWiki Categories
+3. Enabling sitelink 'Direct Access' so Pages know their Wikibase entry (needed for generating ToC as well as allowing later infobox entries on Pages based on Wikibase entry)
 
 ### Media upload
 1. Media upload setup (DONE)
