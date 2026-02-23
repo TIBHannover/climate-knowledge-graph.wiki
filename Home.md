@@ -2,7 +2,7 @@
 
 ### Project management
 
-* [Project phases and steps](phases)
+* [Project phases and steps](Project-Stages-and-Steps)
 
 #### Working notes
 
