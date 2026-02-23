@@ -15,10 +15,18 @@
 2. Set MediaWiki Categories
 3. Enabling sitelink 'Direct Access' so Pages know their Wikibase entry (needed for generating ToC as well as allowing later infobox entries on Pages based on Wikibase entry)
 
-### Media upload
-1. Media upload setup (DONE)
+### Asset upload
+1. Media upload setup - manual uploads work (DONE)
 2. Image configuration for display (use default) (DONE)
 3. Auomatic media upload and display in Pages
+
+### Manual Page content cleaning
+1. Agree how the cut off from the automatic import can be achieved.
+2. Document option for future workflows of how automatic and manual workflows can be combined, as well concepts and ideas.
+3. Define batches for cleaning
+4. Define and test, semi-manual cleaning processes
+5. Start cleaning
+ 
 ## Wikibase Import
 ### Data model(s) setup
 1. Report backbone data model implementation (WIP)
