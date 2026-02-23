@@ -7,6 +7,7 @@
 #### Working notes
 
 * [Media assets](media-assets)
+* [MediaWiki UX Styling & data driven design](MediaWiki-UX-Styling)
 
 ### How to documentation
 
