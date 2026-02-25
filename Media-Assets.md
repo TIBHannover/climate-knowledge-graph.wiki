@@ -59,7 +59,8 @@ Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 | WordPress | SRCCL/Chapter 2 | https://test.kewl.org/wiki/IPCC:Srccl:Chapter:Chapter-2 | `[[File:https://www.ipcc.ch/site/assets/uploads/sites/4/2020/01/C2_Box-2.1-Figure-1_Final-1024x791.jpg]]` | | |
 | |  |  | `[[File:https://www.ipcc.ch/site/assets/uploads/sites/4/2019/11/Figure-2.1-1024x504.png]]` | | |
 | |  |  | `[[File:../../../site/assets/uploads/sites/4/2020/01/table-2.5.png]]` | | |
-| WordPress | SRCCL/Chapter 7 | https://test.kewl.org/wiki/IPCC:Srccl:Chapter:Chapter-7 | `` | | |
+| WordPress | SRCCL/Chapter 7 | https://test.kewl.org/wiki/IPCC:Srccl:Chapter:Chapter-7 | `[[File:https://www.ipcc.ch/site/assets/uploads/sites/4/2019/12/7.1.jpg]]` | | |
+| |  |  | `[[File:../../../site/assets/uploads/sites/4/2020/01/table-7.2-a.png]]` | | |
 
 
 ### Assets to be removed
