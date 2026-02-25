@@ -52,5 +52,5 @@ SYR:Longer-Report https://test.kewl.org/wiki/IPCC:Syr:Longer-report
 
 Gatsby reports:
 * All links underneath assets, like `[https://www.ipcc.ch/figures/figure-2-5 ]`
-* Links like `[[IPCC:Wg1:Figures:Summary-for-policymakers:Figure-spm-5|Wg1:Figures:Summary-for-policymakers:Figure-spm-5]]`
+* Links like `[[IPCC:Wg1:Figures:Summary-for-policymakers:Figure-spm-5|Wg1:Figures:Summary-for-policymakers:Figure-spm-5]]` or `[[IPCC:Wg2:Figures:Summary-for-policymakers:Figure-spm-1|Wg2:Figures:Summary-for-policymakers:Figure-spm-1]]`
 
