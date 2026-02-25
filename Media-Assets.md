@@ -41,5 +41,7 @@ SYR:Longer-Report https://test.kewl.org/wiki/IPCC:Syr:Longer-report
 
 [Syr:Downloads:Report:Ipcc_ar6_syr_longerreport.pdf](https://test.kewl.org/w/index.php?title=IPCC:Syr:Downloads:Report:Ipcc_ar6_syr_longerreport.pdf&action=edit&redlink=1)
 
-Gatsby reports:  All links underneath assets, like `[https://www.ipcc.ch/figures/figure-2-5 ]`
+Gatsby reports:
+- All links underneath assets, like `[https://www.ipcc.ch/figures/figure-2-5 ]`
+- Links like `[[IPCC:Wg1:Figures:Summary-for-policymakers:Figure-spm-5|Wg1:Figures:Summary-for-policymakers:Figure-spm-5]]`
 
