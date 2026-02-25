@@ -38,6 +38,7 @@ Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 | |  |  | `[[File:../../downloads/figures/IPCC_AR6_WGI_Chapter12_Table_12_1_1.jpg]]` | | |
 | Gatsby | WGII/SPM | https://test.kewl.org/wiki/IPCC:Wg2:Chapter:Summary-for-policymakers | `[[File:https://ipcc.ch/report/ar6/wg2/downloads/figures/IPCC_AR6_WGII_Figure_SPM_001.png]]` | | |
 | Gatsby | WGII/TS | https://test.kewl.org/wiki/IPCC:Wg2:Chapter:Technical-summary | `[[File:https://ipcc.ch/report/ar6/wg2/downloads/figures/IPCC_AR6_WGII_Figure_TS_001.png]]` | | |
+| |  |  | `[[File:https://ipcc.ch/report/ar6/wg2/downloads/figures/IPCC_AR6_WGII_Figure_TS_013a]]` | Maybe an error? Only occurence, .png missing | |
 | Gatsby | WGII/Chapter 2 | https://test.kewl.org/wiki/IPCC:Wg2:Chapter:Chapter-2 |  | | |
 | Gatsby | WGII/Cross-Chapter Paper 1 | https://test.kewl.org/wiki/IPCC:Wg2:Chapter:Ccp1 |  | | |
 
