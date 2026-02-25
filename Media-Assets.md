@@ -42,8 +42,9 @@ Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 | Gatsby | WGII/Chapter 2 | https://test.kewl.org/wiki/IPCC:Wg2:Chapter:Chapter-2 | `[[File:https://ipcc.ch/report/ar6/wg2/downloads/figures/IPCC_AR6_WGII_Figure_2_001.png]]` | | |
 | |  |  | `[[File:https://www.ipcc.ch/report/ar6/wg2/downloads/figures/IPCC_AR6_WG2_Chapter2_Table_2_3_1.png]]` | | |
 | Gatsby | WGII/Cross-Chapter Paper 1 | https://test.kewl.org/wiki/IPCC:Wg2:Chapter:Ccp1 | `[[File:https://ipcc.ch/report/ar6/wg2/downloads/figures/IPCC_AR6_WGII_Figure_CCP1_001.png]]` | | |
-| Gatsby | WGIII/SPM | https://test.kewl.org/wiki/IPCC:Wg3:Chapter:Summary-for-policymakers |  | | |
-| Gatsby | WGIII/TS | https://test.kewl.org/wiki/IPCC:Wg3:Chapter:Technical-summary |  | | |
+| Gatsby | WGIII/SPM | https://test.kewl.org/wiki/IPCC:Wg3:Chapter:Summary-for-policymakers | `[[File:https://ipcc.ch/report/ar6/wg3/downloads/figures/IPCC_AR6_WGIII_Box_SPM_1_Figure_1.png]]` | | |
+| Gatsby | WGIII/TS | https://test.kewl.org/wiki/IPCC:Wg3:Chapter:Technical-summary | `[[File:https://ipcc.ch/report/ar6/wg3/downloads/figures/IPCC_AR6_WGIII_Figure_TS_1.png]]` | | |
+| |  |  | `[[File:https://www.ipcc.ch/report/ar6/wg3/chapter/technical-summary/ts-web-resources/image/1.jpg]]` | | |
 | Gatsby | WGIII/Chapter 16 | https://test.kewl.org/wiki/IPCC:Wg3:Chapter:Chapter-16 |  | | |
 
 
