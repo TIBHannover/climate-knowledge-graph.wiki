@@ -32,7 +32,7 @@ Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 
 ### Assets to be removed
 
-SYP:Longer-Report https://test.kewl.org/wiki/IPCC:Syr:Longer-report 
+SYR:Longer-Report https://test.kewl.org/wiki/IPCC:Syr:Longer-report 
 
 [Syr:Downloads:Report:Ipcc_ar6_syr_longerreport.pdf](https://test.kewl.org/w/index.php?title=IPCC:Syr:Downloads:Report:Ipcc_ar6_syr_longerreport.pdf&action=edit&redlink=1)
 
