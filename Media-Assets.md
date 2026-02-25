@@ -61,6 +61,18 @@ Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 | |  |  | `[[File:../../../site/assets/uploads/sites/4/2020/01/table-2.5.png]]` | | |
 | WordPress | SRCCL/Chapter 7 | https://test.kewl.org/wiki/IPCC:Srccl:Chapter:Chapter-7 | `[[File:https://www.ipcc.ch/site/assets/uploads/sites/4/2019/12/7.1.jpg]]` | | |
 | |  |  | `[[File:../../../site/assets/uploads/sites/4/2020/01/table-7.2-a.png]]` | | |
+| WordPress | SROCC/SPM | https://test.kewl.org/wiki/IPCC:Srocc:Chapter:Summary-for-policymakers | `[[File:../../../site/assets/uploads/sites/3/2019/10/SPM-icons.jpg]]` | | |
+| |  |  | `[[File:../../../site/assets/uploads/sites/3/2019/10/SPM-Icon-xxoo.png]]` | | |
+| |  |  | `[[File:https://www.ipcc.ch/site/assets/uploads/sites/3/2019/12/SROCC_SPM1_Final_RGB-2319x3000.jpg]]` | | |
+| WordPress | SROCC/TS | https://test.kewl.org/wiki/IPCC:Srocc:Chapter:Technical-summary | `[[File:https://www.ipcc.ch/site/assets/uploads/sites/3/2019/11/IPCC-SROCC-TS_2.jpg]]` | | |
+| WordPress | SROCC/Chapter 3 | https://test.kewl.org/wiki/IPCC:Srocc:Chapter:Chapter-3-2 | `[[File:https://www.ipcc.ch/site/assets/uploads/sites/3/2019/10/IPCC-SROCC-CH_3_1.jpg]]` | | |
+| |  |  | `[[File:../../../site/assets/uploads/sites/3/2019/10/table3.1.png]]` | | |
+
+### Detected file types
+* png
+* jpg
+
+### Detected paths
 
 
 ### Assets to be removed
