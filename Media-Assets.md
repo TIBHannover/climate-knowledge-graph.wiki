@@ -31,7 +31,7 @@ Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 |  |  | - | `File:https://ipcc.ch/report/ar6/wg3/downloads/figures/IPCC AR6 SYR Table Figure 2 5.png` | With no square brackets. Only 1 instance. | @mrchristian I cannot find this? |
 | | | | `[[File:https://ipcc.ch/report/ar6/wg3/downloads/figures/IPCC_AR6_SYR_Table_Figure_2_5.png]]` | | |
 | Gatsby | WGI/SPM | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Summary-for-policymakers | `[[File:../../downloads/figures/IPCC_AR6_WGI_SPM_Figure_1.png]]` | | |
-| Gatsby | WGI/TS | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Technical-summary | | | |
+| Gatsby | WGI/TS | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Technical-summary | `[[File:https://ipcc.ch/report/ar6/wg1/downloads/figures/IPCC_AR6_WGI_TS_Figure_1.png]]` | | |
 | Gatsby | WGI/Chapter 1 | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Chapter-1 | | | |
 | Gatsby | WGI/Chapter 12 | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Chapter-12 | | | |
 
