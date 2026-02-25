@@ -53,7 +53,10 @@ Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 | | |  | `[[File:../../../site/assets/uploads/sites/2/2019/10/chapter_1_SM.jpg]]]` | maybe not necessary? thumb for download | |
 | WordPress | SR1.5/Chapter 3 | https://test.kewl.org/wiki/IPCC:Sr15:Chapter:Chapter-3 | `[[File:https://www.ipcc.ch/site/assets/uploads/sites/2/2018/11/Figure-3.1-update-1024x693.jpg]]` | | |
 | |  |  | `[[File:../../../site/assets/uploads/sites/2/2019/09/3sm-463x600.jpg]]]` | maybe not necessary? thumb for download | |
-
+| WordPress | SRCCL/SPM | https://test.kewl.org/wiki/IPCC:Srccl:Chapter:Summary-for-policymakers | `[[File:https://www.ipcc.ch/site/assets/uploads/sites/4/2019/11/SPM1-approval-v7-USletter-791x1024.png]]` | | |
+| |  |  | `[[File:../../../site/assets/uploads/sites/4/2019/11/08112019_Table_Erata_3_Open-sans-1024x564.png]]` | | |
+| WordPress | SRCCL/Chapter 2 | https://test.kewl.org/wiki/IPCC:Srccl:Chapter:Chapter-2 | `` | | |
+| WordPress | SRCCL/Chapter 7 | https://test.kewl.org/wiki/IPCC:Srccl:Chapter:Chapter-7 | `` | | |
 
 
 
