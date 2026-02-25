@@ -73,7 +73,9 @@ Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 * jpg
 
 ### Detected paths
-
+* Absolute paths to https://ipcc.ch/
+* Absolute paths to https://www.ipcc.ch/
+* Relative paths to https://ipcc.ch/
 
 ### Assets to be removed
 
