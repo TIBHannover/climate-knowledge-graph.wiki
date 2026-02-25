@@ -32,7 +32,7 @@ Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 | | | | `[[File:https://ipcc.ch/report/ar6/wg3/downloads/figures/IPCC_AR6_SYR_Table_Figure_2_5.png]]` | | |
 | Gatsby | WGI/SPM | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Summary-for-policymakers | `[[File:../../downloads/figures/IPCC_AR6_WGI_SPM_Figure_1.png]]` | | |
 | Gatsby | WGI/TS | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Technical-summary | `[[File:https://ipcc.ch/report/ar6/wg1/downloads/figures/IPCC_AR6_WGI_TS_Figure_1.png]]` | | |
-| Gatsby | WGI/Chapter 1 | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Chapter-1 | | | |
+| Gatsby | WGI/Chapter 1 | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Chapter-1 | `[[File:https://ipcc.ch/report/ar6/wg1/downloads/figures/IPCC_AR6_WGI_Figure_1_1.png]]` | | |
 | Gatsby | WGI/Chapter 12 | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Chapter-12 | | | |
 
 ### Assets to be removed
@@ -42,6 +42,7 @@ SYR:Longer-Report https://test.kewl.org/wiki/IPCC:Syr:Longer-report
 [Syr:Downloads:Report:Ipcc_ar6_syr_longerreport.pdf](https://test.kewl.org/w/index.php?title=IPCC:Syr:Downloads:Report:Ipcc_ar6_syr_longerreport.pdf&action=edit&redlink=1)
 
 Gatsby reports:
-- All links underneath assets, like `[https://www.ipcc.ch/figures/figure-2-5 ]`
-- Links like `[[IPCC:Wg1:Figures:Summary-for-policymakers:Figure-spm-5|Wg1:Figures:Summary-for-policymakers:Figure-spm-5]]`
+* All links underneath assets, like `[https://www.ipcc.ch/figures/figure-2-5 ]`
+* Links like `[[IPCC:Wg1:Figures:Summary-for-policymakers:Figure-spm-5|Wg1:Figures:Summary-for-policymakers:Figure-spm-5]]`
+* Links like `[[File:https://ipcc.ch/report/ar6/wg1/downloads/figures/IPCC_AR6_WGI_TS_Box_6_Figure_1.png]]`
 
