@@ -36,6 +36,11 @@ Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 | Gatsby | WGI/Chapter 12 | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Chapter-12 | `[[File:https://ipcc.ch/report/ar6/wg1/downloads/figures/IPCC_AR6_WGI_Figure_12_1.png]]` | | |
 | |  |  | `[[File:https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-12/ch12-web-resources/image/Map_Table_12.3.png]]` | | |
 | |  |  | `[[File:../../downloads/figures/IPCC_AR6_WGI_Chapter12_Table_12_1_1.jpg]]` | | |
+| Gatsby | WGI/SPM | https://test.kewl.org/wiki/IPCC:Wg2:Chapter:Summary-for-policymakers |  | | |
+| Gatsby | WGI/TS | https://test.kewl.org/wiki/IPCC:Wg2:Chapter:Technical-summary |  | | |
+| Gatsby | WGII/Chapter 2 | https://test.kewl.org/wiki/IPCC:Wg2:Chapter:Chapter-2 |  | | |
+| Gatsby | WGII/Cross-Chapter Paper 1 | https://test.kewl.org/wiki/IPCC:Wg2:Chapter:Ccp1 |  | | |
+
 
 
 
