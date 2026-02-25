@@ -33,7 +33,7 @@ Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 | Gatsby | WGI/SPM | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Summary-for-policymakers | `[[File:../../downloads/figures/IPCC_AR6_WGI_SPM_Figure_1.png]]` | | |
 | Gatsby | WGI/TS | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Technical-summary | `[[File:https://ipcc.ch/report/ar6/wg1/downloads/figures/IPCC_AR6_WGI_TS_Figure_1.png]]` | | |
 | Gatsby | WGI/Chapter 1 | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Chapter-1 | `[[File:https://ipcc.ch/report/ar6/wg1/downloads/figures/IPCC_AR6_WGI_Figure_1_1.png]]` | | |
-| Gatsby | WGI/Chapter 12 | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Chapter-12 | | | |
+| Gatsby | WGI/Chapter 12 | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Chapter-12 | `[[File:https://ipcc.ch/report/ar6/wg1/downloads/figures/IPCC_AR6_WGI_Figure_12_1.png]]` | | |
 
 ### Assets to be removed
 
