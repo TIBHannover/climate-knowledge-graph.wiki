@@ -48,6 +48,11 @@ Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 | Gatsby | WGIII/Chapter 9 | https://test.kewl.org/wiki/IPCC:Wg3:Chapter:Chapter-9  | `[[File:https://ipcc.ch/report/ar6/wg3/downloads/figures/IPCC_AR6_WGIII_Box_9_1_Figure_1.png]]` | | |
 | |  |   | `[[File:../../downloads/figures/IPCC_AR6_WGIII_Table_9_5.png]]` | | |
 | Gatsby | WGIII/Chapter 16 | https://test.kewl.org/wiki/IPCC:Wg3:Chapter:Chapter-16 | `[[File:https://ipcc.ch/report/ar6/wg3/downloads/figures/IPCC_AR6_WGIII_Box_16_3_Figure_1.png]]` | | |
+| WordPress | SR1.5/SPM | https://test.kewl.org/wiki/IPCC:Sr15:Chapter:Spm | `[[File:https://www.ipcc.ch/site/assets/uploads/sites/2/2019/02/SPM1_figure-final-947x1024.png]]` | | |
+| WordPress | SR1.5/Chapter 1 | https://test.kewl.org/wiki/IPCC:Sr15:Chapter:Chapter-1 | `[[File:https://www.ipcc.ch/site/assets/uploads/sites/2/2019/01/Chapter-1-figure-1-1024x568.png]]` | | |
+| | |  | `[[File:../../../site/assets/uploads/sites/2/2019/10/chapter_1_SM.jpg]]]` | maybe not necessary? thumb for download | |
+| WordPress | SR1.5/Chapter 3 | https://test.kewl.org/wiki/IPCC:Sr15:Chapter:Chapter-3 | `[[File:https://www.ipcc.ch/site/assets/uploads/sites/2/2018/11/Figure-3.1-update-1024x693.jpg]]` | | |
+| |  |  | `[[File:../../../site/assets/uploads/sites/2/2019/09/3sm-463x600.jpg]]]` | maybe not necessary? thumb for download | |
 
 
 
