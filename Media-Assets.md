@@ -30,6 +30,10 @@ Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 | Gatsby | SYR/Longer report | https://test.kewl.org/wiki/IPCC:Syr:Longer-report | `[[File:../downloads/figures/IPCC_AR6_SYR_Table_2_2.png]]` |  |  |
 |  |  | - | `File:https://ipcc.ch/report/ar6/wg3/downloads/figures/IPCC AR6 SYR Table Figure 2 5.png` | With no square brackets. Only 1 instance. | @mrchristian I cannot find this? |
 | | | | `[[File:https://ipcc.ch/report/ar6/wg3/downloads/figures/IPCC_AR6_SYR_Table_Figure_2_5.png]]` | | |
+| Gatsby | WGI/SPM | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Summary-for-policymakers | | | |
+| Gatsby | WGI/TS | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Technical-summary | | | |
+| Gatsby | WGI/Chapter 1 | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Chapter-1 | | | |
+| Gatsby | WGI/Chapter 12 | https://test.kewl.org/wiki/IPCC:Wg1:Chapter:Chapter-12 | | | |
 
 ### Assets to be removed
 
@@ -37,5 +41,5 @@ SYR:Longer-Report https://test.kewl.org/wiki/IPCC:Syr:Longer-report
 
 [Syr:Downloads:Report:Ipcc_ar6_syr_longerreport.pdf](https://test.kewl.org/w/index.php?title=IPCC:Syr:Downloads:Report:Ipcc_ar6_syr_longerreport.pdf&action=edit&redlink=1)
 
-All links underneath assets, like `[https://www.ipcc.ch/figures/figure-2-5 ]`
+Gatsby reports:  All links underneath assets, like `[https://www.ipcc.ch/figures/figure-2-5 ]`
 
