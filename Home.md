@@ -12,6 +12,7 @@
 ### How to documentation
 
 * [MediaWiki & Wikibase admin](MediaWiki-and-Wikibase-Admin)
+* [MediaWiki & Wikibase API](MediaWiki-Wikibase-API)
 
 ## Methodology Climate Knowledge Graph (ClimateKG) construction
 
