@@ -28,7 +28,7 @@ From Wiki Page: https://test.kewl.org/wiki/IPCC:Sr15:Chapter:Spm
 
 Made with Table Generator: https://www.tablesgenerator.com/markdown_tables
 
-| Source CMS type | Report (Chapter) | MediaWiki | Link pattern wikitext source | Notes | Review status |
+| Source CMS type | Report (Chapter) | MediaWiki | Link pattern wikitext source (Not parsed HTML) | Notes | Review status |
 |---|---|---|---|---|---|
 | Gatsby | SYR/SPM | https://test.kewl.org/wiki/IPCC:Syr | `[[File:downloads/figures/summary-for-policymakers/IPCC_AR6_SYR_SPM_Figure1.png]]` |  | Correct SW 20 Feb |
 | Gatsby | SYR/Longer report | https://test.kewl.org/wiki/IPCC:Syr:Longer-report | `[[File:../downloads/figures/IPCC_AR6_SYR_Table_2_2.png]]` |  |  |
