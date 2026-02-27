@@ -1,6 +1,6 @@
 **HELP: Get_the_contents_of_a_page**
 
-Issue: #139 
+Issue: #139 https://github.com/TIBHannover/climate-knowledge-graph/issues/139
 
 https://www.mediawiki.org/wiki/API:Get_the_contents_of_a_page
 
