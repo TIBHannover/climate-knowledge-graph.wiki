@@ -18,7 +18,11 @@ Asset path patterns depending on report type.
 
 https://github.com/TIBHannover/climate-knowledge-graph/issues/129
 
-Note: When wikitext using ``File:`` it renders in MediaWiki as Capitalised link ``[[File:downloads`` turns to ``[[File:Downloads``
+Note: When wikitext using ``File:`` it renders in MediaWiki as Capitalised link ``[[File:downloads`` turns to ``[[File:Downloads`` the same is for http to Http.
+
+NB: need to be aware we MediaWiki rendering is converting _ to "%20" underscore to space character. Original image is https://www.ipcc.ch/site/assets/uploads/sites/3/2019/11/IPCC-SROCC-TS_1.jpg renderes in HTML as https://www.ipcc.ch/site/assets/uploads/sites/3/2019/11/IPCC-SROCC-TS%201.jpg
+
+From Wiki Page: https://test.kewl.org/wiki/IPCC:Sr15:Chapter:Spm
 
 ### Table of link patterns
 
