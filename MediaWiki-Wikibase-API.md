@@ -1,6 +1,6 @@
 **HELP: Get_the_contents_of_a_page**
 
-Note: Page versions are needed minus MediaWiki parsing, localised 
+Note: Page versions are needed minus MediaWiki parsing, localised content Templates, etc.
 
 Issue: #139 https://github.com/TIBHannover/climate-knowledge-graph/issues/139
 
