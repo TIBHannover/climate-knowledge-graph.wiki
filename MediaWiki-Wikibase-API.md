@@ -30,5 +30,9 @@ Exchange text, removing localised content: Templates, local links, etc
 
 https://www.mediawiki.org/wiki/Extension:InterwikiExtracts
 
+The book extension also oututs HTML
+
+https://www.mediawiki.org/wiki/Extension:PdfBook
+
 ---
 
