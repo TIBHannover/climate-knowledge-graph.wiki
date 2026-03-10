@@ -1,6 +1,6 @@
 ## Standard review list
 
-| Completeness | Status | Notes | Reviewer | Example links |
+| Criteria | Status | Notes | Reviewer | Example links |
 |---|---|---|---|---|
 | Completeness |  |  |  |  |
 | Headers / outline |  |  |  |  |
