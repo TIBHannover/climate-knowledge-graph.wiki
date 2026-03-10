@@ -1,3 +1,17 @@
+## Standard review list
+
+| Completeness | Status | Notes | Reviewer | Example links |
+|---|---|---|---|---|
+| Completeness |  |  |  |  |
+| Headers / outline |  |  |  |  |
+| Text formatting |  |  |  |  |
+| Images / captions |  |  |  |  |
+| Tables / captions |  |  |  |  |
+| Footnotes |  |  |  |  |
+| References |  |  |  |  |
+| Boxes |  |  |  |  |
+| Asset link pattern |  |  |  |  |
+
 ## MediaWiki Diffs
 
 https://www.mediawiki.org/wiki/Help:Diff - Yellow is removed. Blue is added.
