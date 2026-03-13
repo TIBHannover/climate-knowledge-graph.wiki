@@ -59,6 +59,8 @@ It is understood that pywikibot can be scripted to configure Namespace and Subpa
 * Get rid of "Chapter"
 * Use forward slashes instead of colons
 
+Issue Notes: https://github.com/TIBHannover/climate-knowledge-graph/issues/150
+
 ### B. Report navigation (Previous | Next | Top)
 
 * SW/LO provide an index per report: Title, Chapter link required and other information ([This can be done in our main content spreadsheet](https://docs.google.com/spreadsheets/d/1qWmnNQ-syLw8VotTaRIvVspAffnLLKMjItt3a_z1iNE/edit?gid=211608804#gid=211608804))
