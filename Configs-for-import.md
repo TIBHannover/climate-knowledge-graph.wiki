@@ -19,7 +19,7 @@ C. Standard MediaWiki configs:
 1. Assign Page Template on import (SW/LO)
 1. Assign Page Category on import (SW/LO)
 
-D. Coypright notes:
+D. Copyright notes:
 
 1. Assets assigned Copyright notice on import. Might be possible to set a default in File Page Template. (SW/LO)
 1. Pages assigned Copyright noice on import (SW/LO)
