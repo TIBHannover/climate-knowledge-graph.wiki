@@ -67,21 +67,21 @@ Issue Notes: https://github.com/TIBHannover/climate-knowledge-graph/issues/150
 * Book nav template setup in MediaWiki - SW
 * pywikibot use index in importing
 
-C. Standard MediaWiki configs:
+### C. Standard MediaWiki configs:
 
 * SW setup MediaWiki Templates and Categories
 * Include named remplates on pywikibot import. Minimum there would be one template for all imports, unless Naviation template requires a template per report.
 * Include Categories on import. These will be IPCC, AR6
 
-D. Copyright notices:
+### D. Copyright notices:
 
 SW needs to setup configuration templates in MediaWiki for Pages and Files.
 
-E. Assets:
+### E. Assets:
 
 SW to set the desired Image page display confuration.
 
-F. MediaWiki/Wikibase config:
+### F. MediaWiki/Wikibase config:
 
 1. Assign MediaWiki Pages 'sitelink' information in Page Information to uniquely link Pages to Wikibase items. There is a functionality of MediaWiki/Wikibase called Sitelinks, it allows the allocation of a MediaWiki Page to a Wikimedia Item as a unique connection. This allows the inclusion of metadata in inforboxes on the MediaWiki Pages, etc.
 
