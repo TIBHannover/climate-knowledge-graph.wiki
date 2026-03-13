@@ -1,5 +1,7 @@
 ## The config list for MediaWiki / Wikibase
 
+## SUMMARY
+
 A. Using MediaWiki Subpages:
 
 1. Page URL name on import need changing to work with MediaWiki Subpages (SW/LO)
@@ -7,31 +9,34 @@ A. Using MediaWiki Subpages:
 1. Setup of Namespace to allow Subpages (SW/LO)
 1. Setup of Pages for: AR6, Reports in Namespace IPCC (SW/LO)
 1. Use of WikiMedia subpages feature set on pywikibot import for Pages
+
+B. Report navigation (Previous | Next | Top)
+
 1. Provide Report Index for use in import with pywikibot (SW/LO)
 
-B. Standard MediaWiki configs:
+C. Standard MediaWiki configs:
 
 1. Assign Page Template on import (SW/LO)
 1. Assign Page Category on import (SW/LO)
 
-C. Coypright notes:
+D. Coypright notes:
 
 1. Assets assigned Copyright notice on import. Might be possible to set a default in File Page Template. (SW/LO)
 1. Pages assigned Copyright noice on import (SW/LO)
 
-D. Assets:
+E. Assets:
 
 1. Image format settings for Page embed
 
-E. MediaWiki/Wikibase config:
+F. MediaWiki/Wikibase config:
 
 1. Assign MediaWiki Pages 'sitelink' information in Page Information to uniquely link Pages to Wikibase items.
 
-## Details
+## DETAILS
 
 ### A. Using MediaWiki Subpages
 
-We use MediaWiki Subpages as it enables a variety of navigation features: Book navigation (Previous, Next, Top); breadcrumbs. As well as URL structure.
+We use MediaWiki Subpages as it enables a variety of navigation features, breadcrumbs, as well as URL structure.
 
 Setting up a Namespace along with the Subpages allows the URL to have the naming needed.
 
