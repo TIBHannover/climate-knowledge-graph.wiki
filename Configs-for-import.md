@@ -49,7 +49,7 @@ SW and LO can setup Pages needed to setup Subpage structure.
 
 Namespace and Subpage use affects the URL structure.
 
-What was `IPCC:Syr:Longer-report` needs to become `IPCC:AR6/SYR/Longer-Report.
+What was `IPCC:Syr:Longer-report` needs to become `IPCC:AR6/SYR/Longer-Report`
 
 It is understood that pywikibot can be scripted to configure Namespace and Subpage (Subpages are set vey simply by setting the URL to have appropriate paths). `
 
