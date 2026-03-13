@@ -81,6 +81,6 @@ SW to set the desired Image page display confuration.
 
 ### F. MediaWiki/Wikibase config:
 
-1. Assign MediaWiki Pages 'sitelink' information in Page Information to uniquely link Pages to Wikibase items. There is a functionality of MediaWiki/Wikibase called Sitelinks, it allows the allocation of a MediaWiki Page to a Wikimedia Item as a unique connection. This allows the inclusion of metadata in inforboxes on the MediaWiki Pages, etc.
+* Assign MediaWiki Pages 'sitelink' information in Page Information to uniquely link Pages to Wikibase items. There is a functionality of MediaWiki/Wikibase called Sitelinks, it allows the allocation of a MediaWiki Page to a Wikimedia Item as a unique connection. This allows the inclusion of metadata in inforboxes on the MediaWiki Pages, etc.
 
 
