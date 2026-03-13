@@ -31,4 +31,28 @@ E. MediaWiki/Wikibase config:
 
 ### A. Using MediaWiki Subpages
 
+We use MediaWiki Subpages as it enables a variety of navigation features: Book navigation (Previous, Next, Top); breadcrumbs. As well as URL structure.
+
+Setting up a Namespace along with the Subpages allows the URL to have the naming needed.
+
+SW and LO can setup Pages needed to setup Subpage structure.
+
+**What needs configuring: Darron**
+
+* Create Namespace IPCC 
+* Enable Subpages for Namespace
+
+Namespace and Subpage use affects the URL structure.
+
+What was `IPCC:Syr:Longer-report` needs to become `IPCC:AR6/SYR/Longer-Report.
+
+It is understood that pywikibot can be scripted to configure Namespace and Subpage (Subpages are set vey simply by setting the URL to have appropriate paths). `
+
+* Get rid of "IPCC" in the URLs (this will be provided from the namespace)
+* Instead, add "AR6"
+* Change spelling for report abbrevations to uppercase and: SYR, WGI, WGII, WGIII, SR15, SRCCL, SROCC
+* Get rid of "Chapter"
+* Use forward slashes instead of colons
+
+Report indexes
 
