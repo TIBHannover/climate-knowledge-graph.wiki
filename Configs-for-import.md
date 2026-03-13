@@ -42,8 +42,6 @@ Setting up a Namespace along with the Subpages allows the URL to have the naming
 
 SW and LO can setup Pages needed to setup Subpage structure.
 
-**What needs configuring: Darron**
-
 * Create Namespace IPCC 
 * Enable Subpages for Namespace
 
