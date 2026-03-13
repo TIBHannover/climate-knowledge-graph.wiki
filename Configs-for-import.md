@@ -1,4 +1,4 @@
-## The config list 
+## The config list for MediaWiki / Wikibase
 
 Using MediaWiki Subpages:
 
