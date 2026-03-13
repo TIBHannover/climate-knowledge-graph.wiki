@@ -2,7 +2,7 @@
 
 ## SUMMARY
 
-A. Using MediaWiki Subpages:
+A. Using MediaWiki Subpages with Namespace:
 
 1. Page URL name on import need changing to work with MediaWiki Subpages (SW/LO)
 1. Setup of a Namespace on MediaWiki. Namespace: IPCC. Import pages into namespace (SW/LO)
