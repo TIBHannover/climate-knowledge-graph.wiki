@@ -67,3 +67,10 @@ Issue Notes: https://github.com/TIBHannover/climate-knowledge-graph/issues/150
 * Book nav template setup in MediaWiki - SW
 * pywikibot use index in importing
 
+C. Standard MediaWiki configs:
+
+* SW setup MediaWiki Templates and Categories
+* Include named remplates on pywikibot import. Minimum there would be one template for all imports, unless Naviation template requires a template per report.
+* Include Categories on import. These will be IPCC, AR6
+
+ 
