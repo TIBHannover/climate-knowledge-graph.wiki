@@ -73,11 +73,11 @@ Issue Notes: https://github.com/TIBHannover/climate-knowledge-graph/issues/150
 
 ### D. Copyright notices:
 
-SW needs to setup configuration templates in MediaWiki for Pages and Files.
+* SW needs to setup configuration templates in MediaWiki for Pages and Files.
 
 ### E. Assets:
 
-SW to set the desired Image page display confuration.
+* SW to set the desired Image page display confuration.
 
 ### F. MediaWiki/Wikibase config:
 
