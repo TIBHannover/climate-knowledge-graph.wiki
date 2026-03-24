@@ -28,7 +28,17 @@ Data RSEs: Laura Oldenbourg, Simon Worthington
 * Expand gender acronyms
 * Allign all persons to Chapters (some persons only assigned to Report)
 
-* Using Python with copilot
+Using Python with copilot
+
+Normalisation issue to be dealt with - the roles need mapping and this would need input from IPCC as role names appear to overlap.
+
+`Acronym,Full Name,Maps To`
+`CLA,Coordinating Lead Author,Coordinating Lead Author`
+`LA,Lead Author,Lead Author`
+`RE,Review Editor,Review Editor`
+`CWT,Core Writing Team,Core Writing Team`
+`Author,Author,Lead Author`
+`Lead,Lead,Coordinating Lead Author`
 
 
 
