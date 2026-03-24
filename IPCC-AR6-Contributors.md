@@ -1,0 +1,32 @@
+Working data here: [data/authors
+](https://github.com/TIBHannover/climate-knowledge-graph/tree/main/data/authors) | Source on [Google Docs](https://docs.google.com/spreadsheets/d/1Rr2EX5dymRFIK-Uxgycn8mp7A456oHlygNqQ6SVoNGQ/edit?gid=0#gid=0) | From IPCC website.
+
+## Initial scoping of source
+
+* Data sources located - August 2025 
+* Initail Quatification made and published Zenodo https://doi.org/10.5281/zenodo.17516065
+
+## Data collection
+
+* Collection completed from https://apps.ipcc.ch/report/authors/ https://github.com/TIBHannover/climate-knowledge-graph/issues/156
+
+## Experiments: Dashboarding
+
+* @rqpe made a sample dashboard of gender and Global North/Global South comparison
+* Working stats: https://tibhannover.github.io/climate-knowledge-graph/dashboard.html 
+
+## Normalisation
+
+* Uppercase names
+* Country names
+* Expand role acronyms
+* Expand gender acronyms
+* Allign all persons to Chapters (some persons only assigned to Report)
+
+* Using Python with copilot
+
+
+
+
+
+
