@@ -1,6 +1,10 @@
 Working data here: [data/authors
 ](https://github.com/TIBHannover/climate-knowledge-graph/tree/main/data/authors) | Source on [Google Docs](https://docs.google.com/spreadsheets/d/1Rr2EX5dymRFIK-Uxgycn8mp7A456oHlygNqQ6SVoNGQ/edit?gid=0#gid=0) | [From IPCC website](https://apps.ipcc.ch/report/authors/).
 
+Data RSE: Laura Oldebourg, SimonWorthington
+
+#semanticClimate volunteer contributions: Raquel Perez de eulate
+
 ## Initial scoping of source
 
 * Data sources located - August 2025 
