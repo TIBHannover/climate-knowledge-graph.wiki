@@ -1,5 +1,5 @@
 Working data here: [data/authors
-](https://github.com/TIBHannover/climate-knowledge-graph/tree/main/data/authors) | Source on [Google Docs](https://docs.google.com/spreadsheets/d/1Rr2EX5dymRFIK-Uxgycn8mp7A456oHlygNqQ6SVoNGQ/edit?gid=0#gid=0) | From IPCC website.
+](https://github.com/TIBHannover/climate-knowledge-graph/tree/main/data/authors) | Source on [Google Docs](https://docs.google.com/spreadsheets/d/1Rr2EX5dymRFIK-Uxgycn8mp7A456oHlygNqQ6SVoNGQ/edit?gid=0#gid=0) | [From IPCC website](https://apps.ipcc.ch/report/authors/).
 
 ## Initial scoping of source
 
@@ -9,10 +9,11 @@ Working data here: [data/authors
 ## Data collection
 
 * Collection completed from https://apps.ipcc.ch/report/authors/ https://github.com/TIBHannover/climate-knowledge-graph/issues/156
+* Manual collection - copy paste
 
 ## Experiments: Dashboarding
 
-* @rqpe made a sample dashboard of gender and Global North/Global South comparison
+* @rqpe made a sample dashboard of gender and Global North/Global South comparison https://rqpe.github.io/mapa-data/
 * Working stats: https://tibhannover.github.io/climate-knowledge-graph/dashboard.html 
 
 ## Normalisation
