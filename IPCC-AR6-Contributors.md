@@ -30,7 +30,7 @@ Data RSEs: Laura Oldenbourg, Simon Worthington
 
 Using Python with copilot
 
-Normalisation issue to be dealt with - the roles appear to need mapping and this would need input from IPCC as role names appear to overlap. #162
+Normalisation issue to be dealt with - the roles appear to need mapping and this would need input from IPCC as role names appear to overlap. [Issue #162](https://github.com/TIBHannover/climate-knowledge-graph/issues/162)
 
 # IPCC AR6 Author Roles
 
