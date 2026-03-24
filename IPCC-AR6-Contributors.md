@@ -7,7 +7,7 @@ Data RSEs: Laura Oldenbourg, Simon Worthington
 
 ## Initial scoping of source
 
-* Data sources located - August 2025 
+* Data sources located - August 2025 https://github.com/TIBHannover/climate-knowledge-graph/issues/33
 * Initail Quatification made and published Zenodo https://doi.org/10.5281/zenodo.17516065
 
 ## Data collection
