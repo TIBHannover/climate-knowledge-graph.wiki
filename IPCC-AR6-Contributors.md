@@ -3,7 +3,7 @@ Working data here: [data/authors
 
 Data RSE: Laura Oldebourg, SimonWorthington
 
-#semanticClimate volunteer contributions: Raquel Perez de eulate
+#semanticClimate volunteer contributions: Raquel Perez de Eulate
 
 ## Initial scoping of source
 
