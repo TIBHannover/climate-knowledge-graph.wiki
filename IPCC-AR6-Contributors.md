@@ -30,15 +30,18 @@ Data RSEs: Laura Oldenbourg, Simon Worthington
 
 Using Python with copilot
 
-Normalisation issue to be dealt with - the roles need mapping and this would need input from IPCC as role names appear to overlap.
+Normalisation issue to be dealt with - the roles appear to need mapping and this would need input from IPCC as role names appear to overlap. #162
 
-`Acronym,Full Name,Maps To`
-`CLA,Coordinating Lead Author,Coordinating Lead Author`
-`LA,Lead Author,Lead Author`
-`RE,Review Editor,Review Editor`
-`CWT,Core Writing Team,Core Writing Team`
-`Author,Author,Lead Author`
-`Lead,Lead,Coordinating Lead Author`
+# IPCC AR6 Author Roles
+
+| Acronym | Full Name                  | Maps To                    |
+|---------|----------------------------|----------------------------|
+| CLA     | Coordinating Lead Author   | Coordinating Lead Author   |
+| LA      | Lead Author                | Lead Author                |
+| RE      | Review Editor              | Review Editor              |
+| CWT     | Core Writing Team          | Core Writing Team          |
+| Author  | Author                     | Lead Author                |
+| Lead    | Lead                       | Coordinating Lead Author   |
 
 
 
