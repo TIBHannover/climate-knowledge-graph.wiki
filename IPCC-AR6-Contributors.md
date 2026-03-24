@@ -13,7 +13,7 @@ Working data here: [data/authors
 
 ## Experiments: Dashboarding
 
-* @rqpe made a sample dashboard of gender and Global North/Global South comparison https://rqpe.github.io/mapa-data/
+* @rqpe made a sample dashboard of gender and Global North/Global South comparison https://github.com/rqpe/mapa-data  https://rqpe.github.io/mapa-data/
 * Working stats: https://tibhannover.github.io/climate-knowledge-graph/dashboard.html 
 
 ## Normalisation
