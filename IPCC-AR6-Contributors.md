@@ -1,5 +1,9 @@
-Working data here: [data/authors
+Working data, Python scripts, protocol here: [data/authors
 ](https://github.com/TIBHannover/climate-knowledge-graph/tree/main/data/authors) | Source on [Google Docs](https://docs.google.com/spreadsheets/d/1Rr2EX5dymRFIK-Uxgycn8mp7A456oHlygNqQ6SVoNGQ/edit?gid=0#gid=0) | [From IPCC website](https://apps.ipcc.ch/report/authors/).
+
+[Detailed protocol - copilot](https://github.com/TIBHannover/climate-knowledge-graph/blob/main/data/authors/rdm-protocol.md)
+
+[Dashboard](Working stats: https://tibhannover.github.io/climate-knowledge-graph/dashboard.html )
 
 Data RSEs: Laura Oldenbourg, Simon Worthington
 
