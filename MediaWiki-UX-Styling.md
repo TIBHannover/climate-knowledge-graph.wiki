@@ -30,7 +30,7 @@ Personas
 Question: What are their needs? How do we provide what they need?
 
 * Data scientist: 1. Enrich data, 2. Use data.
-* Citizen Science projects: 1. Take part in #sC Chapter Champions? 2. Take part in re-publishing hackathon (making guides based on IPCC reports). 3. Improve Wikidata IPCC entries with Wiki Project Citizen Science and Climate Change.
+* Citizen Science projects: 1. Take part in #sC Chapter Champions? 2. Take part in re-publishing hackathon (making guides based on IPCC reports). 3. Improve Wikidata IPCC entries with Wiki Project Citizen Science and Climate Change. 4. Data scientists edit.
 * Policy communities: 1. Find literature supporting their question, share the literature with stakeholders/audience.
 
 Branding/messaging
