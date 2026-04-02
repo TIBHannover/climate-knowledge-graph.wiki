@@ -4,7 +4,16 @@
 * https://www.mediawiki.org/wiki/Help:Contents
 * https://www.mediawiki.org/wiki/Manual:FAQ
 
+See also, basic intruductions: https://workingwithmediawiki.com/book/ 
+
 ## MediaWiki
+
+#### Files and images
+
+##### Files setup (Images)
+
+1. Enable upload: https://www.mediawiki.org/wiki/Manual:Configuring_file_uploads php.ini `file_uploads = On ` and LocalSettings.php `$wgEnableUploads = true; # Enable uploads`
+2. Enable licence:
 
 ### Checklist
 
@@ -13,20 +22,9 @@
 | File upload  | Works  |  Simon 2026-02-10 | [File:Turin.jpg](https://test.kewl.org/wiki/File:Turin.jpg) |
 | Licence enables  |   |   | |
 
-### Setup
-
-#### Files and images
-
-##### Files
-
-1. Enable upload: https://www.mediawiki.org/wiki/Manual:Configuring_file_uploads php.ini `file_uploads = On ` and LocalSettings.php `$wgEnableUploads = true; # Enable uploads`
-2. Enable licence:
-
 ##### Images
 
 https://www.mediawiki.org/wiki/Help:Images
-
-
 
 #### Formatting 
 
@@ -37,6 +35,14 @@ https://www.mediawiki.org/wiki/Help:Formatting
 * Cache - https://www.mediawiki.org/wiki/Manual:Purge `http://example.org/wiki/Main_Page?action=purge`
 
 Add this to URL to purge cache: `?action=purge`
+
+#### Categories
+
+Categories are used for Tags in MediaWiki. See: https://workingwithmediawiki.com/book/chapter5.html
+
+
+
+
 
 ## Wikibase
 
