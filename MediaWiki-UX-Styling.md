@@ -101,3 +101,25 @@ Site has these parts:
 From the query interface use Examples to see different example: https://query.wikidata.org/
 
 `<iframe style="width: 80vw; height: 50vh; border: none;" src="https://query.wikidata.org/embed.html#%23Recent%20events%0A%23%20----%0A%23title%3A%20Recent%20events%0ASELECT%20%3Fevent%20%3FeventLabel%20%3Fdate%0AWITH%20%7B%0A%20%20SELECT%20DISTINCT%20%3Fevent%20%3Fdate%0A%20%20WHERE%20%7B%0A%20%20%20%20%23%20find%20events%0A%20%20%20%20%3Fevent%20wdt%3AP31%2Fwdt%3AP279%2a%20wd%3AQ1190554.%0A%20%20%20%20%23%20with%20a%20point%20in%20time%20or%20start%20date%0A%20%20%20%20OPTIONAL%20%7B%20%3Fevent%20wdt%3AP585%20%3Fdate.%20%7D%0A%20%20%20%20OPTIONAL%20%7B%20%3Fevent%20wdt%3AP580%20%3Fdate.%20%7D%0A%20%20%20%20%23%20but%20at%20least%20one%20of%20those%0A%20%20%20%20FILTER%28BOUND%28%3Fdate%29%20%26%26%20DATATYPE%28%3Fdate%29%20%3D%20xsd%3AdateTime%29.%0A%20%20%20%20%23%20not%20in%20the%20future%2C%20and%20not%20more%20than%2031%20days%20ago%0A%20%20%20%20BIND%28NOW%28%29%20-%20%3Fdate%20AS%20%3Fdistance%29.%0A%20%20%20%20FILTER%280%20%3C%3D%20%3Fdistance%20%26%26%20%3Fdistance%20%3C%2031%29.%0A%20%20%7D%0A%20%20LIMIT%205%0A%7D%20AS%20%25i%0AWHERE%20%7B%0A%20%20INCLUDE%20%25i%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22%5BAUTO_LANGUAGE%5D%2Cmul%2Cen%22%20.%20%7D%0A%7D" referrerpolicy="origin" sandbox="allow-scripts allow-same-origin allow-popups" ></iframe>`
+
+## Colour palette and font pair
+
+### Palette (WIP)
+
+Coolors https://coolors.co/user/palettes/69ce10bea0a722000e398630
+
+`- CSV`
+
+`feff03,00aeef,2b3990,1600ff,b3b3b3,030001`
+
+`- With #`
+
+`#feff03, #00aeef, #2b3990, #1600ff, #b3b3b3, #030001`
+
+<img width="1600" height="1200" alt="CKG" src="https://github.com/user-attachments/assets/746bb6be-4c86-479c-a725-7d6a8983af22" />
+
+### Font pair
+
+These dont have to be applied to themes (MediaWiki) just for materials where appropiate.
+
+Font pair needs selecting.
