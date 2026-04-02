@@ -8,6 +8,10 @@ See also, basic intruductions: https://workingwithmediawiki.com/book/
 
 ## MediaWiki
 
+#### Content admin
+
+* Categories used for tracking: https://www.mediawiki.org/wiki/Help:Tracking_categories
+
 #### Files and images
 
 ##### Files setup (Images)
@@ -45,6 +49,10 @@ Basics
 * Categories are used for Tags in MediaWiki. See: https://workingwithmediawiki.com/book/chapter5.html
 * https://www.mediawiki.org/wiki/Help:Categories
 
+Notes
+
+* There are special categories used for content admin (tracking) https://www.mediawiki.org/wiki/Help:Tracking_categories
+* Categories can be hidden
 
 
 
