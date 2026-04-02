@@ -38,7 +38,12 @@ Add this to URL to purge cache: `?action=purge`
 
 #### Categories
 
-Categories are used for Tags in MediaWiki. See: https://workingwithmediawiki.com/book/chapter5.html
+##### Help 
+
+Basics
+
+* Categories are used for Tags in MediaWiki. See: https://workingwithmediawiki.com/book/chapter5.html
+* https://www.mediawiki.org/wiki/Help:Categories
 
 
 
