@@ -4,7 +4,8 @@
 
 ## Design Resources
 
-[How is styling done](https://www.mediawiki.org/wiki/Manual:Themes) in MediaWiki? 
+* [How is styling done](https://www.mediawiki.org/wiki/Manual:Themes) in MediaWiki? 
+* [Templates](https://meta.wikimedia.org/wiki/Learning_patterns/Doing_more,_with_templates:_A_tutorial_for_Wikimedia_project_creators)
 
 ### Example site
 
