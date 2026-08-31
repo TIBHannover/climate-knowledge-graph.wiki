@@ -14,17 +14,17 @@
 
 Question: **What are their needs?** _How do we provide what they need?_
 
-1. **Data scientist:**  
-   1. Use data.
-   2. Enrich data.
+1. **Policymaker:** 
+   1. Find literature supporting their question, save and share literature with stakeholders/audience.
+   2. Use data supplied by ClimateKG.
 1. **Citizen Scienctist:** 
    1. Take part in AI youth citizen science activities of #semanticClimate organisation: 
         A. Chapter Champions (maintenance and care of chapters) 
         B. Climate Handbooks Hackathon (making climate guides based on IPCC reports).
    3. Improve Wikidata IPCC entries with ClimateKG and Wiki Project: A. Project Citizen Science and B. Project Climate Change. 
-1. **Policymaker:** 
-   1. Find literature supporting their question, save and share literature with stakeholders/audience.
-   2. Use data supplied by ClimateKG.
+1. **Data scientist:**  
+   1. Use data.
+   2. Enrich data.
 
 #### Solutions
 
