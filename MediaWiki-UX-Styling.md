@@ -37,6 +37,9 @@ Question: **What are their needs?** _How do we provide what they need?_
 Government Digital Service (GDS) UK
 
 * Design Principles: https://www.gov.uk/guidance/government-design-principles
+* GDS: https://gds.blog.gov.uk/2018/06/22/introducing-the-gov-uk-design-system/
+* Design: https://www.gov.uk/service-manual/design 
+* Design System: https://design-system.service.gov.uk/get-started/
 
 
 
