@@ -6,6 +6,10 @@
 
 ### Personas
 
+**Data scientist**  
+**Citizen Scienctist** 
+**Policymaker**
+
 Question: **What are their needs?** _How do we provide what they need?_
 
 1. **Data scientist:**  
@@ -19,7 +23,7 @@ Question: **What are their needs?** _How do we provide what they need?_
    1. Find literature supporting their question, share the literature with stakeholders/audience.
    2. Use data supplied by ClimateKG.
 
-Branding/messaging
+## Branding/messaging
 
 * FAIR Publishing!
 * Climate knowledge liberation (check #sC branding)
