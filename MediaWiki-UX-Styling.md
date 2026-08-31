@@ -1,6 +1,6 @@
 ## Project Kanban
 
-[MediaWiki Config and Styling](https://github.com/orgs/TIBHannover/projects/14/views/3)
+[UX Web Design MediaWiki](https://github.com/orgs/TIBHannover/projects/14/views/3)
 
 ## Design Resources
 
