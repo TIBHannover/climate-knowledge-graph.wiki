@@ -14,23 +14,35 @@
 
 Question: **What are their needs?** _How do we provide what they need?_
 
-1. **Policymaker:** 
+1. **Policymaker (PM):** 
    1. Find literature supporting their question, save and share literature with stakeholders/audience.
    2. Use data supplied by ClimateKG.
-1. **Citizen Scienctist:** 
+1. **Citizen Scienctist (CS):** 
    1. Take part in AI youth citizen science activities of #semanticClimate organisation: 
         A. Chapter Champions (maintenance and care of chapters) 
         B. Climate Handbooks Hackathon (making climate guides based on IPCC reports).
    3. Improve Wikidata IPCC entries with ClimateKG and Wiki Project: A. Project Citizen Science and B. Project Climate Change. 
-1. **Data scientist:**  
+1. **Data scientist (DS):**  
    1. Use data.
    2. Enrich data.
 
 #### Solutions
 
-* TBC
-* TBC
-* TBC
+Iteration 1.0: Use personas 1, 2, and 3 and povide soltions to assumed needs. Use this first round to: A. Communicate what the project is about and resources it has, and B. To then consult and research with users to make Iteration 1.1.
+
+1. PM: How to use literature: How to use data.
+1. CS: Invite people to take part; Provide information on each activity: the process, steps, learning points and rewards, and application process.
+1. DS: Know what the data is; How to access data; technology and systems; how to enrich data.
+
+**Implementation**
+
+1. Home page
+2. Pager per persona group
+3. IPCC AR6 Report: Web browse page; Data browse page
+
+**Wireframe**
+
+
 
 ### UX Methodolgy and design patterns/resources
 
@@ -40,6 +52,7 @@ Government Digital Service (GDS) UK
 * GDS: https://gds.blog.gov.uk/2018/06/22/introducing-the-gov-uk-design-system/
 * Design: https://www.gov.uk/service-manual/design 
 * Design System: https://design-system.service.gov.uk/get-started/
+* GDS GitHub: https://github.com/alphagov
 
 
 
