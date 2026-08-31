@@ -31,15 +31,15 @@ Personas
 Question: **What are their needs?** _How do we provide what they need?_
 
 1. **Data scientist:**  
-   2. Use data.
-   3. Enrich data,
+   1. Use data.
+   2. Enrich data.
 1. **Citizen Scienctist:** 
    1. Take part in youth citizen science activities: Chapter Champions? 
    2. Take part in re-publishing hackathon (making guides based on IPCC reports). 
    3. Improve Wikidata IPCC entries with Wiki Project: Citizen Science and Climate Change. 
 1. **Policymaker:** 
    1. Find literature supporting their question, share the literature with stakeholders/audience.
-   2. USe data supplied by ClimateKG
+   2. Use data supplied by ClimateKG.
 
 Branding/messaging
 
