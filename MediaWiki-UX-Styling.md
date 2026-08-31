@@ -6,9 +6,9 @@
 
 ### Personas
 
-**Data scientist**  
-**Citizen Scienctist** 
-**Policymaker**
+* **Data scientist**  
+* **Citizen Scienctist** 
+* **Policymaker**
 
 Question: **What are their needs?** _How do we provide what they need?_
 
