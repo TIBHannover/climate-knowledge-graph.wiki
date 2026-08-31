@@ -23,6 +23,16 @@ Question: **What are their needs?** _How do we provide what they need?_
    1. Find literature supporting their question, share the literature with stakeholders/audience.
    2. Use data supplied by ClimateKG.
 
+### UX Methodolgy and design patterns/resources
+
+Government Digital Service (GDS) UK
+
+* Design Principles: https://www.gov.uk/guidance/government-design-principles
+
+
+
+
+
 ## Branding/messaging
 
 * FAIR Publishing!
