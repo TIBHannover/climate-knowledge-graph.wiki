@@ -23,7 +23,7 @@ Question: **What are their needs?** _How do we provide what they need?_
         B. Climate Handbooks Hackathon (making climate guides based on IPCC reports).
    3. Improve Wikidata IPCC entries with ClimateKG and Wiki Project: A. Project Citizen Science and B. Project Climate Change. 
 1. **Policymaker:** 
-   1. Find literature supporting their question, share the literature with stakeholders/audience.
+   1. Find literature supporting their question, save and share literature with stakeholders/audience.
    2. Use data supplied by ClimateKG.
 
 #### Solutions
