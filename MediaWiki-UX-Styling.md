@@ -21,7 +21,7 @@ Question: **What are their needs?** _How do we provide what they need?_
    1. Take part in AI youth citizen science activities of #semanticClimate organisation: 
         A. Chapter Champions (maintenance and care of chapters) 
         B. Publishing Hackathon (making guides based on IPCC reports).
-   3. Improve Wikidata IPCC entries with Wiki Project: Citizen Science and Climate Change. 
+   3. Improve Wikidata IPCC entries with ClimateKG and Wiki Project: A. Project Citizen Science and B. Project Climate Change. 
 1. **Policymaker:** 
    1. Find literature supporting their question, share the literature with stakeholders/audience.
    2. Use data supplied by ClimateKG.
