@@ -2,31 +2,9 @@
 
 [UX Web Design MediaWiki](https://github.com/orgs/TIBHannover/projects/14/views/3)
 
-## Design Resources
-
-* [How is styling done](https://www.mediawiki.org/wiki/Manual:Themes) in MediaWiki? 
-* [Templates](https://meta.wikimedia.org/wiki/Learning_patterns/Doing_more,_with_templates:_A_tutorial_for_Wikimedia_project_creators)
-
-### Example site
-
-MediaWiki
-
-* https://monoskop.org/Monoskop
-* https://monoskop.org/Wikis
-
-Wikibase
-
-* https://wikiba.se/showcase/ 
-* https://www.wikidata.org/wiki/Wikidata:Tools/Visualize_data
-   * https://openartbrowser.org/en/
-
-Currated Wikibase list
-
-* https://openartbrowser.org/en/
- 
 ## UX
 
-Personas
+### Personas
 
 Question: **What are their needs?** _How do we provide what they need?_
 
@@ -131,3 +109,25 @@ Coolors https://coolors.co/user/palettes/69ce10bea0a722000e398630
 These dont have to be applied to themes (MediaWiki) just for materials where appropiate.
 
 Font pair needs selecting.
+
+## Design Resources
+
+* [How is styling done](https://www.mediawiki.org/wiki/Manual:Themes) in MediaWiki? 
+* [Templates](https://meta.wikimedia.org/wiki/Learning_patterns/Doing_more,_with_templates:_A_tutorial_for_Wikimedia_project_creators)
+
+### Example site
+
+MediaWiki
+
+* https://monoskop.org/Monoskop
+* https://monoskop.org/Wikis
+
+Wikibase
+
+* https://wikiba.se/showcase/ 
+* https://www.wikidata.org/wiki/Wikidata:Tools/Visualize_data
+   * https://openartbrowser.org/en/
+
+Currated Wikibase list
+
+* https://openartbrowser.org/en/
