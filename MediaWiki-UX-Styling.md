@@ -10,6 +10,8 @@
 * **Citizen Scienctist** 
 * **Policymaker**
 
+#### Need
+
 Question: **What are their needs?** _How do we provide what they need?_
 
 1. **Data scientist:**  
@@ -22,6 +24,12 @@ Question: **What are their needs?** _How do we provide what they need?_
 1. **Policymaker:** 
    1. Find literature supporting their question, share the literature with stakeholders/audience.
    2. Use data supplied by ClimateKG.
+
+#### Solutions
+
+* TBC
+* TBC
+* TBC
 
 ### UX Methodolgy and design patterns/resources
 
