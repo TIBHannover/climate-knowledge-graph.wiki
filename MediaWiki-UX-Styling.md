@@ -55,10 +55,6 @@ Government Digital Service (GDS) UK
 * Design System: https://design-system.service.gov.uk/get-started/
 * GDS GitHub: https://github.com/alphagov
 
-
-
-
-
 ## Branding/messaging
 
 * FAIR Publishing!
@@ -171,3 +167,17 @@ Wikibase
 Currated Wikibase list
 
 * https://openartbrowser.org/en/
+
+CSS resources
+
+* Content Security Policy (CSP)
+* https://www.w3schools.com/csS/css3_flexbox.asp
+* https://www.w3schools.com/csS/css_grid.asp
+* https://www.goat1000.com/svggraph.php
+* https://apexcharts.com/
+* https://d3js.org/
+* https://www.chartjs.org/ 
+
+
+
+
