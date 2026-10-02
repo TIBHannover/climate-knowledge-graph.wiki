@@ -55,6 +55,12 @@ Government Digital Service (GDS) UK
 * Design System: https://design-system.service.gov.uk/get-started/
 * GDS GitHub: https://github.com/alphagov
 
+Design resources, font, patterns
+
+IBM
+
+* https://www.ibm.com/design/language/infographics/infograms
+
 ## Branding/messaging
 
 * FAIR Publishing!
