@@ -61,6 +61,10 @@ IBM
 
 * https://www.ibm.com/design/language/infographics/infograms
 
+Other
+
+BfR - https://www.bfr.bund.de/en/
+
 ## Branding/messaging
 
 * FAIR Publishing!
